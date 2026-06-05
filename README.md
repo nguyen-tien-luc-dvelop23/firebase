@@ -1,10 +1,4 @@
-Mình **đã kiểm tra repository của bạn** trên GitHub (`nguyen-tien-luc-dvelop23/firebase`). Hiện tại **README gốc rất ngắn** (chỉ có vài dòng giới thiệu mặc định của Flutter project) và không có mô tả chi tiết 📄 — nên mình sẽ viết lại **README chi tiết giúp bạn** để bạn *copy & dán trực tiếp* vào file `README.md` trong repository của bạn.
 
----
-
-# 📘 README.md đầy đủ cho dự án Firebase + Flutter
-
-````markdown
 # 📱 Flutter Firebase App
 
 Một dự án khởi đầu ứng dụng Flutter được tích hợp với Firebase — sẵn sàng để phát triển thêm tính năng *Authentication*, *Database*, *Hosting*, *Cloud Functions*, v.v.
